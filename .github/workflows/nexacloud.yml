@@ -1,4 +1,4 @@
-name: Deploy NexaCloud
+name: Deploy NexaCloud12
 on:
   push:
     branches: [main]
@@ -6,7 +6,7 @@ on:
   repository_dispatch:
     types: [nexacloud-redeploy]
 permissions:
-  id-token: write1
+  id-token: write
   contents: read
   pull-requests: write
 jobs:
