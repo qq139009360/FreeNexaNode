@@ -6,7 +6,7 @@ on:
   repository_dispatch:
     types: [nexacloud-redeploy]
 permissions:
-  id-token: write
+  id-token: write1
   contents: read
   pull-requests: write
 jobs:
